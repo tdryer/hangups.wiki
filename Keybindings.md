@@ -12,5 +12,6 @@ These however, can be changed by launching the program with an argument for swit
 ```
  --key-next-tab KEY_NEXT_TAB
  --key-prev-tab KEY_PREV_TAB
+ --key-close-tab KEY_CLOSE_TAB
  --key-quit KEY_QUIT
 ```
