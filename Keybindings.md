@@ -4,6 +4,8 @@ Hangups comes with default keybindings for some actions:
 
 **Previous tab:** Ctrl + u
 
+**Close tab:** Ctrl + w
+
 **Quitting:** Ctrl + e
 
 These however, can be changed by launching the program with an argument for switching them:
