@@ -25,8 +25,8 @@ date-format: < %m-%d >
 time-format: (%I:%M:%S %p)
 
 [Keybindings]
-key-prev-tab: tab
-key-next-tab: shift tab
+key-prev-tab: shift tab
+key-next-tab: tab
 key-close-tab: ctrl w
 key-quit: ctrl e
 key-menu: ctrl n
