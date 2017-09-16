@@ -16,7 +16,7 @@ These however, can be changed by launching the program with an argument for swit
  --key-quit KEY_QUIT
 ```
 
-You can also specify key bindings in a config file. The default location for hangups config file is provided via the `hangups -h` command. Here is a sample config file:
+You can also specify key bindings in a config file. The default location for the hangups config file is provided via the `hangups -h` command. Here is a sample config file:
 
 ```
 [General]
